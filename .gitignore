@@ -1,0 +1,62 @@
+# Documentation & reference materials (non-source)
+docs/
+*.pdf
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Testing & type-checking caches
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Packaging / virtual environments
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Local environment & secrets (keep example template)
+.env
+.env.*
+!.env.example
+
+# IDE, OS, notebooks & scratch files
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+tmp/
+temp/
+scratch/
+
+# Hydra / PyTorch Lightning / experiment runtime outputs
+outputs/
+multirun/
+lightning_logs/
+wandb/
+checkpoints/
+*.ckpt
+*.pt
+*.pth
+*.safetensors
+
+# Pre-extracted feature caches & dropout memmaps (large binary artifacts)
+*.hdf
+*.h5
+*.npy
+*.npz
+*.partial.npy
+
+# Experiment logs & results
+logs/
+ALFM/logs/

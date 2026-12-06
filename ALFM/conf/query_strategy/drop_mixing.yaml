@@ -1,0 +1,14 @@
+# @package _global_
+# Drop-Mixing: Active Learning via Last-Block Internal-Encoder Dropout & Critical-Budget Mixing.
+# Requires the dropout cache produced by feature_extraction.py with:
+#   dropout_features.enable=true
+defaults:
+  - override /init_strategy: random_init  # random initial pool at t = 0
+
+query_strategy:
+  name: drop_mixing
+  params:
+    drop_mixing_m: 5          # m: number of internal-encoder dropout branches
+    encoder_drop_rate: 0.3    # rho: encoder dropout rate (selects the matching cache)
+    last_k_blocks: 1          # 1 = Last-Block Split-Encoder (default); null = full encoder
+    batch_size: 4096          # unlabeled samples per vectorized GPU chunk
