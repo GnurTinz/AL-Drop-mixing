@@ -6,8 +6,8 @@ defaults:
   - dataset: cifar100
   - classifier: linear_classifier
   # - hydra/launcher: joblib
-  - hydra/hydra_logging: rich_logger
-  - hydra/job_logging: rich_logger
+  - override hydra/hydra_logging: rich_logger
+  - override hydra/job_logging: rich_logger
 
 
 
@@ -108,13 +108,14 @@ hydra:
         alfamix,
         typiclust,
         probcover,
-        drop_query
+        drop_query,
+        drop_mixing,
+        uherding
       model:
         openclip_vit_B16,
         openclip_vit_L14,
         openclip_vit_H14,
         openclip_vit_g14,
-        openclip_vit_G14,
         dino_vit_S14,        
         dino_vit_B14,
         dino_vit_L14,

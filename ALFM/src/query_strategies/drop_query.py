@@ -2,7 +2,6 @@
 
 import logging
 from typing import Any
-from typing import Dict
 
 import numpy as np
 import torch
@@ -107,4 +106,4 @@ class DropQuery(BaseQuery):
                 "drop_query selection violated uniqueness / pool invariants"
             )
 
-        return mask  # , self.meta_data
+        return mask

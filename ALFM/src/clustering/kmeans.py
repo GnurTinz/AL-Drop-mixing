@@ -10,12 +10,6 @@ from numpy.typing import NDArray
 from rich.progress import track
 
 
-def faiss_pd(x: torch.Tensor, y: torch.Tensor) -> torch.Tensor:
-    x, y = x.numpy(), y.numpy()
-    dist_matrix = faiss.pairwise_distances(x, y)
-    return torch.from_numpy(dist_matrix)
-
-
 def torch_pd(x: torch.Tensor, y: torch.Tensor, batch_size: int = 10240) -> torch.Tensor:
     x, y = x.cuda(), y.cuda()
     result = torch.zeros(x.shape[0], y.shape[0], device=x.device)

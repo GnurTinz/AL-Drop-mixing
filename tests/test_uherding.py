@@ -13,7 +13,6 @@ import h5py
 import numpy as np
 import pytest
 import torch
-import torch.nn.functional as F
 import torchmetrics
 from hydra import compose
 from hydra import initialize_config_dir

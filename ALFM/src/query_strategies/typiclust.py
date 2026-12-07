@@ -9,7 +9,6 @@ import pandas as pd
 import torch
 import torch.nn.functional as F
 from numpy.typing import NDArray
-from rich.progress import track
 
 from ALFM.src.clustering.kmeans import cluster_features
 from ALFM.src.init_strategies.typiclust_init import TypiclustInit

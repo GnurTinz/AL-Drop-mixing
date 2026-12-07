@@ -49,6 +49,7 @@ DISPLAY_NAMES: Dict[str, str] = {
     "badge": "BADGE",
     "probcover": "ProbCover",
     "typiclust": "TypiClust",
+    "uherding": "UHerding",
 }
 
 STRATEGY_COLORS: Dict[str, str] = {
@@ -62,6 +63,7 @@ STRATEGY_COLORS: Dict[str, str] = {
     "margins": "#bcbd22",
     "entropy": "#e377c2",
     "coreset": "#2ca02c",
+    "uherding": "#393b79",
 }
 
 DROP_MIXING_PALETTE: List[str] = [
@@ -84,6 +86,9 @@ PRETTY_DATASETS: Dict[str, str] = {
     "cars": "Stanford Cars",
     "aircraft": "FGVC-Aircraft",
     "domainnetreal": "DomainNet-Real",
+    "dtd": "DTD",
+    "ham10000": "HAM10000",
+    "places365": "Places365",
 }
 
 PRETTY_MODELS: Dict[str, str] = {
